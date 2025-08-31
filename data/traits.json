@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "name": "Analytical"
+  },
+  {
+    "id": 2,
+    "name": "Creative"
+  },
+  {
+    "id": 3,
+    "name": "Empathetic"
+  },
+  {
+    "id": 4,
+    "name": "Leader"
+  },
+  {
+    "id": 5,
+    "name": "Detail‑Oriented"
+  },
+  {
+    "id": 6,
+    "name": "Strategic"
+  },
+  {
+    "id": 7,
+    "name": "Innovative"
+  },
+  {
+    "id": 8,
+    "name": "Resilient"
+  },
+  {
+    "id": 9,
+    "name": "Curious"
+  },
+  {
+    "id": 10,
+    "name": "Collaborative"
+  },
+  {
+    "id": 11,
+    "name": "Communicator"
+  },
+  {
+    "id": 12,
+    "name": "Adaptable"
+  },
+  {
+    "id": 13,
+    "name": "Results‑Driven"
+  },
+  {
+    "id": 14,
+    "name": "Patient"
+  },
+  {
+    "id": 15,
+    "name": "Decisive"
+  },
+  {
+    "id": 16,
+    "name": "Organized"
+  },
+  {
+    "id": 17,
+    "name": "Resourceful"
+  },
+  {
+    "id": 18,
+    "name": "Visionary"
+  },
+  {
+    "id": 19,
+    "name": "Practical"
+  },
+  {
+    "id": 20,
+    "name": "Proactive"
+  },
+  {
+    "id": 21,
+    "name": "Learner"
+  },
+  {
+    "id": 22,
+    "name": "Mentor"
+  },
+  {
+    "id": 23,
+    "name": "Problem‑Solver"
+  },
+  {
+    "id": 24,
+    "name": "Data‑Driven"
+  },
+  {
+    "id": 25,
+    "name": "Customer‑Focused"
+  },
+  {
+    "id": 26,
+    "name": "Quality‑Minded"
+  },
+  {
+    "id": 27,
+    "name": "Ethical"
+  },
+  {
+    "id": 28,
+    "name": "Calm Under Pressure"
+  },
+  {
+    "id": 29,
+    "name": "Persistent"
+  },
+  {
+    "id": 30,
+    "name": "Thorough"
+  },
+  {
+    "id": 31,
+    "name": "Growth‑Mindset"
+  },
+  {
+    "id": 32,
+    "name": "Accountable"
+  },
+  {
+    "id": 33,
+    "name": "Entrepreneurial"
+  },
+  {
+    "id": 34,
+    "name": "Diplomatic"
+  },
+  {
+    "id": 35,
+    "name": "Optimistic"
+  },
+  {
+    "id": 36,
+    "name": "Critical Thinker"
+  },
+  {
+    "id": 37,
+    "name": "Systematic"
+  },
+  {
+    "id": 38,
+    "name": "Hands‑On"
+  },
+  {
+    "id": 39,
+    "name": "Big‑Picture"
+  },
+  {
+    "id": 40,
+    "name": "Listener"
+  },
+  {
+    "id": 41,
+    "name": "Self‑Starter"
+  },
+  {
+    "id": 42,
+    "name": "Reliable"
+  },
+  {
+    "id": 43,
+    "name": "Process‑Oriented"
+  },
+  {
+    "id": 44,
+    "name": "Innovator"
+  },
+  {
+    "id": 45,
+    "name": "Planner"
+  },
+  {
+    "id": 46,
+    "name": "Connector"
+  },
+  {
+    "id": 47,
+    "name": "Teacher"
+  },
+  {
+    "id": 48,
+    "name": "Technically Savvy"
+  },
+  {
+    "id": 49,
+    "name": "Service‑Oriented"
+  },
+  {
+    "id": 50,
+    "name": "Owner"
+  }
+]
